@@ -29,7 +29,11 @@ Set the model, strategy, domain, repetitions and model set in `src/main/java/es/
 - `ModelSet.MODELS`: the 10 domain models.
 - `ModelSet.MODELS_WITH_OCL`: the same models with the OCL constraints added after the experts' evaluation.
 
-Then just run the `mvn clean install` command to build the project and generate the `.jar` file.
+Then run:
+
+```bash
+mvn -q compile exec:java
+```
 
 The diagrams are read from `src/main/resources/models` and `src/main/resources/models-with-ocl`, copies of `docs/models` and `docs/experts-judge/models-with-ocl` in [instagen](https://github.com/a-coman/instagen). Other local/test diagrams can go in `src/main/resources/examples/<name>/diagram.use` (gitignored).
 
